@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najmi Shauky Kamil | Personal Blog</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Personal<span>Blog</span></a>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#posts">Post</a>
+      </nav>
+      <button class="burger">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Hello, I’m <span>Najmi</span> 👋</h1>
+        <p>Welcome to my personal blog — a calm digital corner to explore thoughts, learning journeys, and inspirations from technology & creativity.</p>
+        <div class="hero-actions">
+          <a href="#posts" class="btn">View Post</a>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <img src="pin.jpg" alt="illustration">
+      </div>
+    </div>
+  </section>
+
+  <section id="posts" class="posts container">
+    <h2 class="section-title">Link Post</h2>
+    <div class="post-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+      <a href="#modal1" class="post-card">
+        <img src="download.jpg" alt="Post Thumbnail">
+        <div class="post-content">
+          <h3>Tata Cara Installasi 1 DBMS Mysql</h3>
+          <p>Bagaimana Installasi Data Base Mysql?</p>
+          <div class="meta">By <strong>Najmi</strong> • Okt 5, 2025</div>
+        </div>
+      </a>
+
+      <a href="#modal2" class="post-card">
+        <img src="Database Storage free icons designed by phatplus.jpg" alt="Post Thumbnail">
+        <div class="post-content">
+          <h3>Apa itu Attribute, Entittas dan Relasi dalam ERD?</h3>
+          <p>Penjelasan Attribute, Entittas dan Relasi dalam ERD.</p>
+          <div class="meta">By <strong>Najmi</strong> • Okt 5, 2025</div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <div id="modal1" class="modal">
+    <div class="modal-content slide-up">
+      <a href="#" class="close">&times;</a>
+      <h2>Link Tata Cara Installasi</h2>
+      <p>
+        <a href="https://youtu.be/jb-U6YSpKuM?si=TwUOHHH5xDcrnzS7" target="_blank" class="modal-link">
+          https://youtu.be/jb-U6YSpKuM?si=TwUOHHH5xDcrnzS7
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div id="modal2" class="modal">
+    <div class="modal-content slide-up">
+      <a href="#" class="close">&times;</a>
+      <h2>Pengenalan Konsep Basis Data</h2>
+      <p><strong>Atribut (Attribute)</strong></p>
+      <p>Atribut adalah ciri-ciri atau informasi yang menjelaskan suatu entitas. Atribut nanti akan jadi kolom di tabel.</p>
+      <p><strong>Entitas (Entity)</strong></p>
+      <p>Entitas adalah objek utama atau benda nyata/abstrak yang datanya ingin disimpan dalam basis data. Entitas bisa berupa orang, tempat, benda, atau kejadian yang punya karakteristik (atribut).</p>
+      <p><strong>Relasi (Relationship)</strong></p>
+      <p>Relasi adalah hubungan antar entitas dalam sistem. Relasi menunjukkan bagaimana entitas saling berhubungan satu sama lain.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-profile">
+        <img src="download (1).jpg" alt="Profile" class="avatar">
+        <div>
+          <h3>Najmi Shauky Kamil</h3>
+          <p>Personal Blog | Sharing Knowledge & Inspiration</p>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 Najmi Shauky Kamil. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
